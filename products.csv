@@ -1,0 +1,501 @@
+ProductID,ProductName,Category,SubCategory,Brand,CostPrice
+1,Laptop_1,Electronics,Laptop,Sony,252.44
+2,Jacket_2,Fashion,Jacket,Samsung,679.93
+3,Tablet_3,Electronics,Tablet,Nike,41.46
+4,Laptop_4,Electronics,Laptop,Apple,510.3
+5,Tablet_5,Electronics,Tablet,Apple,718.86
+6,Football_6,Sports,Football,Nike,593.37
+7,Laptop_7,Electronics,Laptop,Nike,346.85
+8,Shirt_8,Fashion,Shirt,Sony,111.19
+9,Football_9,Sports,Football,Sony,849.02
+10,Chair_10,Home,Chair,Nike,540.87
+11,Football_11,Sports,Football,Adidas,300.25
+12,Sofa_12,Home,Sofa,Apple,707.53
+13,Tablet_13,Electronics,Tablet,Apple,775.34
+14,Laptop_14,Electronics,Laptop,Samsung,386.32
+15,Tennis Racket_15,Sports,Tennis Racket,Sony,171.03
+16,Chair_16,Home,Chair,Sony,704.8
+17,Tablet_17,Electronics,Tablet,Apple,538.8
+18,Shirt_18,Fashion,Shirt,Nike,385.66
+19,Jacket_19,Fashion,Jacket,Sony,844.42
+20,Laptop_20,Electronics,Laptop,Samsung,807.0
+21,Cricket Bat_21,Sports,Cricket Bat,Samsung,218.87
+22,Chair_22,Home,Chair,Nike,401.68
+23,Football_23,Sports,Football,Sony,148.23
+24,Sofa_24,Home,Sofa,Adidas,434.15
+25,Cricket Bat_25,Sports,Cricket Bat,Apple,997.35
+26,Jacket_26,Fashion,Jacket,Nike,100.0
+27,Laptop_27,Electronics,Laptop,Apple,631.17
+28,Tennis Racket_28,Sports,Tennis Racket,Samsung,390.92
+29,Tennis Racket_29,Sports,Tennis Racket,Sony,971.37
+30,Tablet_30,Electronics,Tablet,Samsung,684.89
+31,Sofa_31,Home,Sofa,Sony,120.44
+32,Football_32,Sports,Football,Nike,13.21
+33,Sofa_33,Home,Sofa,Apple,512.6
+34,Tablet_34,Electronics,Tablet,Sony,843.25
+35,Shirt_35,Fashion,Shirt,Sony,764.89
+36,Tablet_36,Electronics,Tablet,Sony,493.72
+37,Mobile_37,Electronics,Mobile,Sony,247.06
+38,Jacket_38,Fashion,Jacket,Samsung,94.8
+39,Football_39,Sports,Football,Adidas,768.18
+40,Jacket_40,Fashion,Jacket,Nike,947.38
+41,Jeans_41,Fashion,Jeans,Adidas,873.71
+42,Football_42,Sports,Football,Adidas,757.71
+43,Jacket_43,Fashion,Jacket,Sony,405.0
+44,Table_44,Home,Table,Adidas,456.97
+45,Shirt_45,Fashion,Shirt,Samsung,344.7
+46,Jacket_46,Fashion,Jacket,Apple,17.12
+47,Laptop_47,Electronics,Laptop,Samsung,906.37
+48,Chair_48,Home,Chair,Adidas,245.62
+49,Football_49,Sports,Football,Adidas,140.99
+50,Football_50,Sports,Football,Nike,809.42
+51,Shirt_51,Fashion,Shirt,Samsung,662.39
+52,Table_52,Home,Table,Nike,472.35
+53,Tablet_53,Electronics,Tablet,Samsung,70.01
+54,Chair_54,Home,Chair,Apple,199.67
+55,Football_55,Sports,Football,Nike,191.65
+56,Football_56,Sports,Football,Samsung,448.7
+57,Laptop_57,Electronics,Laptop,Adidas,837.67
+58,Laptop_58,Electronics,Laptop,Apple,412.35
+59,Football_59,Sports,Football,Nike,903.42
+60,Jeans_60,Fashion,Jeans,Samsung,985.46
+61,Table_61,Home,Table,Sony,428.78
+62,Football_62,Sports,Football,Apple,303.74
+63,Tablet_63,Electronics,Tablet,Adidas,70.35
+64,Chair_64,Home,Chair,Samsung,588.34
+65,Shirt_65,Fashion,Shirt,Adidas,89.31
+66,Shirt_66,Fashion,Shirt,Adidas,77.28
+67,Jeans_67,Fashion,Jeans,Samsung,942.18
+68,Jacket_68,Fashion,Jacket,Adidas,49.34
+69,Mobile_69,Electronics,Mobile,Adidas,569.57
+70,Table_70,Home,Table,Apple,673.03
+71,Chair_71,Home,Chair,Sony,401.83
+72,Table_72,Home,Table,Sony,929.73
+73,Laptop_73,Electronics,Laptop,Nike,624.95
+74,Laptop_74,Electronics,Laptop,Adidas,221.02
+75,Chair_75,Home,Chair,Sony,882.06
+76,Jeans_76,Fashion,Jeans,Sony,166.17
+77,Sofa_77,Home,Sofa,Adidas,17.74
+78,Sofa_78,Home,Sofa,Samsung,939.54
+79,Jeans_79,Fashion,Jeans,Samsung,890.82
+80,Jeans_80,Fashion,Jeans,Sony,608.78
+81,Chair_81,Home,Chair,Sony,510.35
+82,Chair_82,Home,Chair,Samsung,637.94
+83,Chair_83,Home,Chair,Samsung,340.22
+84,Jacket_84,Fashion,Jacket,Sony,169.97
+85,Tennis Racket_85,Sports,Tennis Racket,Nike,565.3
+86,Laptop_86,Electronics,Laptop,Apple,550.13
+87,Sofa_87,Home,Sofa,Adidas,156.61
+88,Shirt_88,Fashion,Shirt,Sony,371.01
+89,Mobile_89,Electronics,Mobile,Apple,685.25
+90,Mobile_90,Electronics,Mobile,Adidas,885.29
+91,Tennis Racket_91,Sports,Tennis Racket,Apple,926.51
+92,Shirt_92,Fashion,Shirt,Apple,882.6
+93,Laptop_93,Electronics,Laptop,Sony,784.56
+94,Tennis Racket_94,Sports,Tennis Racket,Apple,274.14
+95,Mobile_95,Electronics,Mobile,Samsung,860.01
+96,Shirt_96,Fashion,Shirt,Nike,356.16
+97,Shirt_97,Fashion,Shirt,Samsung,663.43
+98,Cricket Bat_98,Sports,Cricket Bat,Sony,865.71
+99,Table_99,Home,Table,Adidas,405.68
+100,Chair_100,Home,Chair,Samsung,878.27
+101,Chair_101,Home,Chair,Adidas,962.91
+102,Chair_102,Home,Chair,Samsung,600.61
+103,Sofa_103,Home,Sofa,Sony,442.03
+104,Mobile_104,Electronics,Mobile,Adidas,198.18
+105,Tablet_105,Electronics,Tablet,Nike,11.67
+106,Jeans_106,Fashion,Jeans,Nike,79.27
+107,Sofa_107,Home,Sofa,Sony,666.75
+108,Tablet_108,Electronics,Tablet,Sony,512.05
+109,Cricket Bat_109,Sports,Cricket Bat,Nike,700.24
+110,Shirt_110,Fashion,Shirt,Nike,668.28
+111,Tennis Racket_111,Sports,Tennis Racket,Apple,619.36
+112,Table_112,Home,Table,Adidas,835.39
+113,Table_113,Home,Table,Apple,435.59
+114,Table_114,Home,Table,Nike,447.74
+115,Jacket_115,Fashion,Jacket,Nike,795.8
+116,Jacket_116,Fashion,Jacket,Samsung,290.95
+117,Chair_117,Home,Chair,Apple,676.07
+118,Shirt_118,Fashion,Shirt,Apple,34.18
+119,Jeans_119,Fashion,Jeans,Adidas,851.24
+120,Mobile_120,Electronics,Mobile,Nike,887.28
+121,Jacket_121,Fashion,Jacket,Nike,499.43
+122,Shirt_122,Fashion,Shirt,Samsung,893.73
+123,Mobile_123,Electronics,Mobile,Apple,184.13
+124,Football_124,Sports,Football,Adidas,256.71
+125,Mobile_125,Electronics,Mobile,Apple,803.4
+126,Table_126,Home,Table,Adidas,816.86
+127,Tennis Racket_127,Sports,Tennis Racket,Nike,898.24
+128,Cricket Bat_128,Sports,Cricket Bat,Sony,754.26
+129,Sofa_129,Home,Sofa,Nike,630.48
+130,Table_130,Home,Table,Samsung,716.41
+131,Jeans_131,Fashion,Jeans,Sony,326.51
+132,Laptop_132,Electronics,Laptop,Apple,238.95
+133,Jacket_133,Fashion,Jacket,Apple,73.59
+134,Cricket Bat_134,Sports,Cricket Bat,Adidas,471.27
+135,Laptop_135,Electronics,Laptop,Nike,395.58
+136,Tablet_136,Electronics,Tablet,Nike,482.21
+137,Table_137,Home,Table,Nike,854.91
+138,Tennis Racket_138,Sports,Tennis Racket,Adidas,801.87
+139,Jeans_139,Fashion,Jeans,Apple,280.21
+140,Football_140,Sports,Football,Nike,342.77
+141,Tennis Racket_141,Sports,Tennis Racket,Apple,842.1
+142,Jacket_142,Fashion,Jacket,Adidas,36.7
+143,Tennis Racket_143,Sports,Tennis Racket,Adidas,666.37
+144,Tablet_144,Electronics,Tablet,Nike,144.34
+145,Football_145,Sports,Football,Samsung,267.55
+146,Chair_146,Home,Chair,Nike,333.58
+147,Cricket Bat_147,Sports,Cricket Bat,Nike,259.75
+148,Mobile_148,Electronics,Mobile,Samsung,751.53
+149,Mobile_149,Electronics,Mobile,Apple,653.64
+150,Laptop_150,Electronics,Laptop,Apple,207.37
+151,Tablet_151,Electronics,Tablet,Apple,246.16
+152,Tennis Racket_152,Sports,Tennis Racket,Samsung,568.33
+153,Jeans_153,Fashion,Jeans,Sony,769.23
+154,Jacket_154,Fashion,Jacket,Adidas,964.1
+155,Laptop_155,Electronics,Laptop,Sony,117.02
+156,Mobile_156,Electronics,Mobile,Adidas,680.57
+157,Cricket Bat_157,Sports,Cricket Bat,Apple,85.24
+158,Shirt_158,Fashion,Shirt,Sony,851.79
+159,Tablet_159,Electronics,Tablet,Samsung,353.73
+160,Tennis Racket_160,Sports,Tennis Racket,Sony,78.27
+161,Chair_161,Home,Chair,Nike,824.11
+162,Mobile_162,Electronics,Mobile,Sony,639.23
+163,Tennis Racket_163,Sports,Tennis Racket,Apple,441.13
+164,Sofa_164,Home,Sofa,Adidas,776.9
+165,Cricket Bat_165,Sports,Cricket Bat,Adidas,275.71
+166,Shirt_166,Fashion,Shirt,Sony,882.81
+167,Jeans_167,Fashion,Jeans,Adidas,614.23
+168,Cricket Bat_168,Sports,Cricket Bat,Samsung,499.36
+169,Chair_169,Home,Chair,Nike,220.0
+170,Table_170,Home,Table,Sony,881.52
+171,Sofa_171,Home,Sofa,Samsung,521.46
+172,Shirt_172,Fashion,Shirt,Apple,722.87
+173,Tennis Racket_173,Sports,Tennis Racket,Apple,693.7
+174,Cricket Bat_174,Sports,Cricket Bat,Samsung,102.12
+175,Jeans_175,Fashion,Jeans,Apple,313.14
+176,Table_176,Home,Table,Adidas,535.61
+177,Tennis Racket_177,Sports,Tennis Racket,Adidas,337.48
+178,Cricket Bat_178,Sports,Cricket Bat,Sony,258.89
+179,Tablet_179,Electronics,Tablet,Apple,322.39
+180,Shirt_180,Fashion,Shirt,Apple,741.22
+181,Sofa_181,Home,Sofa,Adidas,976.84
+182,Chair_182,Home,Chair,Apple,303.28
+183,Chair_183,Home,Chair,Sony,24.01
+184,Jeans_184,Fashion,Jeans,Samsung,974.55
+185,Sofa_185,Home,Sofa,Apple,641.49
+186,Football_186,Sports,Football,Samsung,578.32
+187,Cricket Bat_187,Sports,Cricket Bat,Nike,347.3
+188,Mobile_188,Electronics,Mobile,Nike,122.95
+189,Mobile_189,Electronics,Mobile,Nike,83.34
+190,Laptop_190,Electronics,Laptop,Apple,813.03
+191,Chair_191,Home,Chair,Apple,127.27
+192,Tennis Racket_192,Sports,Tennis Racket,Adidas,792.83
+193,Jacket_193,Fashion,Jacket,Nike,456.01
+194,Cricket Bat_194,Sports,Cricket Bat,Adidas,990.13
+195,Sofa_195,Home,Sofa,Adidas,69.63
+196,Laptop_196,Electronics,Laptop,Apple,272.0
+197,Laptop_197,Electronics,Laptop,Apple,182.08
+198,Laptop_198,Electronics,Laptop,Samsung,414.43
+199,Cricket Bat_199,Sports,Cricket Bat,Samsung,239.16
+200,Sofa_200,Home,Sofa,Nike,80.47
+201,Jeans_201,Fashion,Jeans,Adidas,664.57
+202,Jeans_202,Fashion,Jeans,Samsung,549.12
+203,Jeans_203,Fashion,Jeans,Apple,80.7
+204,Jeans_204,Fashion,Jeans,Adidas,751.47
+205,Table_205,Home,Table,Samsung,474.01
+206,Sofa_206,Home,Sofa,Nike,943.25
+207,Cricket Bat_207,Sports,Cricket Bat,Samsung,602.06
+208,Tennis Racket_208,Sports,Tennis Racket,Sony,607.68
+209,Laptop_209,Electronics,Laptop,Apple,962.29
+210,Tablet_210,Electronics,Tablet,Sony,580.48
+211,Jeans_211,Fashion,Jeans,Adidas,654.99
+212,Chair_212,Home,Chair,Adidas,441.53
+213,Football_213,Sports,Football,Nike,354.48
+214,Table_214,Home,Table,Samsung,859.16
+215,Table_215,Home,Table,Nike,295.34
+216,Tennis Racket_216,Sports,Tennis Racket,Samsung,460.28
+217,Table_217,Home,Table,Sony,124.76
+218,Tennis Racket_218,Sports,Tennis Racket,Samsung,661.08
+219,Cricket Bat_219,Sports,Cricket Bat,Samsung,195.71
+220,Sofa_220,Home,Sofa,Nike,629.15
+221,Laptop_221,Electronics,Laptop,Sony,553.73
+222,Table_222,Home,Table,Nike,130.21
+223,Jacket_223,Fashion,Jacket,Apple,317.64
+224,Tablet_224,Electronics,Tablet,Nike,102.28
+225,Mobile_225,Electronics,Mobile,Samsung,651.23
+226,Jeans_226,Fashion,Jeans,Sony,513.78
+227,Table_227,Home,Table,Nike,980.44
+228,Jeans_228,Fashion,Jeans,Adidas,153.2
+229,Jacket_229,Fashion,Jacket,Adidas,748.83
+230,Shirt_230,Fashion,Shirt,Sony,774.95
+231,Cricket Bat_231,Sports,Cricket Bat,Adidas,274.5
+232,Mobile_232,Electronics,Mobile,Sony,839.1
+233,Football_233,Sports,Football,Nike,543.19
+234,Table_234,Home,Table,Adidas,765.24
+235,Cricket Bat_235,Sports,Cricket Bat,Sony,870.91
+236,Jacket_236,Fashion,Jacket,Nike,241.23
+237,Football_237,Sports,Football,Sony,747.26
+238,Cricket Bat_238,Sports,Cricket Bat,Apple,500.38
+239,Laptop_239,Electronics,Laptop,Adidas,965.7
+240,Chair_240,Home,Chair,Nike,108.71
+241,Football_241,Sports,Football,Apple,415.88
+242,Shirt_242,Fashion,Shirt,Nike,783.71
+243,Table_243,Home,Table,Adidas,695.78
+244,Mobile_244,Electronics,Mobile,Adidas,386.21
+245,Sofa_245,Home,Sofa,Nike,873.66
+246,Tablet_246,Electronics,Tablet,Samsung,242.42
+247,Chair_247,Home,Chair,Samsung,439.63
+248,Tablet_248,Electronics,Tablet,Samsung,449.24
+249,Chair_249,Home,Chair,Samsung,331.13
+250,Mobile_250,Electronics,Mobile,Sony,381.09
+251,Shirt_251,Fashion,Shirt,Adidas,417.93
+252,Shirt_252,Fashion,Shirt,Apple,88.18
+253,Tennis Racket_253,Sports,Tennis Racket,Apple,502.69
+254,Shirt_254,Fashion,Shirt,Nike,641.53
+255,Cricket Bat_255,Sports,Cricket Bat,Samsung,899.92
+256,Cricket Bat_256,Sports,Cricket Bat,Adidas,166.4
+257,Cricket Bat_257,Sports,Cricket Bat,Adidas,306.16
+258,Tennis Racket_258,Sports,Tennis Racket,Sony,462.27
+259,Chair_259,Home,Chair,Nike,854.8
+260,Laptop_260,Electronics,Laptop,Nike,576.2
+261,Sofa_261,Home,Sofa,Sony,31.72
+262,Cricket Bat_262,Sports,Cricket Bat,Samsung,570.27
+263,Tablet_263,Electronics,Tablet,Nike,834.51
+264,Chair_264,Home,Chair,Adidas,803.91
+265,Jacket_265,Fashion,Jacket,Apple,624.68
+266,Jacket_266,Fashion,Jacket,Samsung,904.37
+267,Mobile_267,Electronics,Mobile,Nike,43.03
+268,Sofa_268,Home,Sofa,Apple,99.23
+269,Table_269,Home,Table,Nike,183.88
+270,Jacket_270,Fashion,Jacket,Sony,535.54
+271,Chair_271,Home,Chair,Sony,914.91
+272,Cricket Bat_272,Sports,Cricket Bat,Sony,806.19
+273,Football_273,Sports,Football,Apple,756.61
+274,Jacket_274,Fashion,Jacket,Nike,967.6
+275,Chair_275,Home,Chair,Nike,23.78
+276,Mobile_276,Electronics,Mobile,Sony,676.1
+277,Sofa_277,Home,Sofa,Nike,824.19
+278,Chair_278,Home,Chair,Apple,476.76
+279,Sofa_279,Home,Sofa,Apple,651.18
+280,Tennis Racket_280,Sports,Tennis Racket,Sony,652.75
+281,Laptop_281,Electronics,Laptop,Samsung,946.8
+282,Table_282,Home,Table,Samsung,106.22
+283,Jeans_283,Fashion,Jeans,Nike,377.3
+284,Tennis Racket_284,Sports,Tennis Racket,Apple,886.56
+285,Mobile_285,Electronics,Mobile,Adidas,414.03
+286,Chair_286,Home,Chair,Sony,225.1
+287,Football_287,Sports,Football,Sony,108.36
+288,Sofa_288,Home,Sofa,Sony,69.94
+289,Chair_289,Home,Chair,Samsung,949.52
+290,Football_290,Sports,Football,Apple,645.29
+291,Laptop_291,Electronics,Laptop,Sony,251.13
+292,Jacket_292,Fashion,Jacket,Apple,77.92
+293,Jacket_293,Fashion,Jacket,Apple,814.92
+294,Jeans_294,Fashion,Jeans,Apple,790.76
+295,Mobile_295,Electronics,Mobile,Apple,987.65
+296,Chair_296,Home,Chair,Samsung,664.45
+297,Laptop_297,Electronics,Laptop,Samsung,364.66
+298,Jacket_298,Fashion,Jacket,Sony,25.62
+299,Chair_299,Home,Chair,Apple,744.3
+300,Tablet_300,Electronics,Tablet,Samsung,481.48
+301,Sofa_301,Home,Sofa,Adidas,117.96
+302,Jacket_302,Fashion,Jacket,Samsung,729.97
+303,Table_303,Home,Table,Samsung,70.22
+304,Cricket Bat_304,Sports,Cricket Bat,Nike,689.24
+305,Tennis Racket_305,Sports,Tennis Racket,Nike,82.76
+306,Mobile_306,Electronics,Mobile,Adidas,156.85
+307,Jeans_307,Fashion,Jeans,Adidas,636.75
+308,Table_308,Home,Table,Adidas,535.25
+309,Tennis Racket_309,Sports,Tennis Racket,Adidas,435.9
+310,Tablet_310,Electronics,Tablet,Adidas,723.63
+311,Jeans_311,Fashion,Jeans,Nike,889.21
+312,Cricket Bat_312,Sports,Cricket Bat,Nike,404.74
+313,Mobile_313,Electronics,Mobile,Nike,319.4
+314,Table_314,Home,Table,Apple,689.95
+315,Football_315,Sports,Football,Samsung,833.45
+316,Mobile_316,Electronics,Mobile,Samsung,747.14
+317,Chair_317,Home,Chair,Adidas,69.38
+318,Sofa_318,Home,Sofa,Samsung,416.7
+319,Tennis Racket_319,Sports,Tennis Racket,Samsung,968.71
+320,Table_320,Home,Table,Samsung,582.14
+321,Shirt_321,Fashion,Shirt,Nike,232.0
+322,Mobile_322,Electronics,Mobile,Adidas,373.89
+323,Sofa_323,Home,Sofa,Apple,809.15
+324,Tablet_324,Electronics,Tablet,Sony,38.66
+325,Sofa_325,Home,Sofa,Sony,922.32
+326,Chair_326,Home,Chair,Apple,871.16
+327,Football_327,Sports,Football,Apple,743.56
+328,Laptop_328,Electronics,Laptop,Adidas,222.98
+329,Cricket Bat_329,Sports,Cricket Bat,Sony,165.84
+330,Sofa_330,Home,Sofa,Sony,779.07
+331,Laptop_331,Electronics,Laptop,Apple,165.84
+332,Tablet_332,Electronics,Tablet,Samsung,279.38
+333,Cricket Bat_333,Sports,Cricket Bat,Adidas,447.62
+334,Chair_334,Home,Chair,Adidas,122.68
+335,Football_335,Sports,Football,Sony,681.44
+336,Tennis Racket_336,Sports,Tennis Racket,Sony,54.96
+337,Tennis Racket_337,Sports,Tennis Racket,Samsung,17.61
+338,Chair_338,Home,Chair,Apple,766.52
+339,Table_339,Home,Table,Samsung,17.65
+340,Football_340,Sports,Football,Apple,386.41
+341,Jacket_341,Fashion,Jacket,Adidas,835.02
+342,Chair_342,Home,Chair,Nike,863.15
+343,Mobile_343,Electronics,Mobile,Samsung,465.16
+344,Mobile_344,Electronics,Mobile,Adidas,434.99
+345,Tennis Racket_345,Sports,Tennis Racket,Nike,296.62
+346,Football_346,Sports,Football,Sony,180.15
+347,Tennis Racket_347,Sports,Tennis Racket,Sony,97.25
+348,Laptop_348,Electronics,Laptop,Nike,592.98
+349,Mobile_349,Electronics,Mobile,Sony,748.35
+350,Jeans_350,Fashion,Jeans,Apple,85.62
+351,Tablet_351,Electronics,Tablet,Adidas,201.96
+352,Table_352,Home,Table,Apple,243.91
+353,Jeans_353,Fashion,Jeans,Apple,181.76
+354,Jacket_354,Fashion,Jacket,Samsung,185.37
+355,Cricket Bat_355,Sports,Cricket Bat,Adidas,762.28
+356,Tennis Racket_356,Sports,Tennis Racket,Adidas,646.56
+357,Sofa_357,Home,Sofa,Sony,159.45
+358,Mobile_358,Electronics,Mobile,Nike,635.07
+359,Sofa_359,Home,Sofa,Samsung,358.42
+360,Mobile_360,Electronics,Mobile,Nike,457.39
+361,Mobile_361,Electronics,Mobile,Sony,85.96
+362,Tablet_362,Electronics,Tablet,Adidas,512.0
+363,Tennis Racket_363,Sports,Tennis Racket,Adidas,954.69
+364,Mobile_364,Electronics,Mobile,Adidas,655.32
+365,Sofa_365,Home,Sofa,Nike,506.35
+366,Mobile_366,Electronics,Mobile,Samsung,812.86
+367,Sofa_367,Home,Sofa,Samsung,509.5
+368,Shirt_368,Fashion,Shirt,Apple,710.55
+369,Tennis Racket_369,Sports,Tennis Racket,Adidas,613.71
+370,Table_370,Home,Table,Sony,393.54
+371,Sofa_371,Home,Sofa,Adidas,61.84
+372,Chair_372,Home,Chair,Sony,103.56
+373,Cricket Bat_373,Sports,Cricket Bat,Sony,726.5
+374,Jeans_374,Fashion,Jeans,Samsung,586.91
+375,Jeans_375,Fashion,Jeans,Sony,968.02
+376,Football_376,Sports,Football,Adidas,711.75
+377,Mobile_377,Electronics,Mobile,Adidas,382.91
+378,Chair_378,Home,Chair,Adidas,102.52
+379,Tennis Racket_379,Sports,Tennis Racket,Sony,28.05
+380,Chair_380,Home,Chair,Apple,348.32
+381,Football_381,Sports,Football,Apple,999.98
+382,Shirt_382,Fashion,Shirt,Sony,845.98
+383,Tablet_383,Electronics,Tablet,Adidas,836.77
+384,Tablet_384,Electronics,Tablet,Sony,877.63
+385,Jacket_385,Fashion,Jacket,Nike,162.71
+386,Jacket_386,Fashion,Jacket,Adidas,810.95
+387,Jacket_387,Fashion,Jacket,Nike,53.26
+388,Sofa_388,Home,Sofa,Apple,969.89
+389,Sofa_389,Home,Sofa,Nike,241.66
+390,Jeans_390,Fashion,Jeans,Nike,904.93
+391,Jeans_391,Fashion,Jeans,Adidas,984.6
+392,Cricket Bat_392,Sports,Cricket Bat,Nike,507.88
+393,Football_393,Sports,Football,Apple,803.25
+394,Jeans_394,Fashion,Jeans,Samsung,644.77
+395,Sofa_395,Home,Sofa,Samsung,714.29
+396,Mobile_396,Electronics,Mobile,Samsung,765.49
+397,Table_397,Home,Table,Adidas,155.88
+398,Football_398,Sports,Football,Apple,818.54
+399,Chair_399,Home,Chair,Nike,62.72
+400,Chair_400,Home,Chair,Nike,994.58
+401,Chair_401,Home,Chair,Samsung,325.5
+402,Tablet_402,Electronics,Tablet,Sony,793.47
+403,Shirt_403,Fashion,Shirt,Sony,918.22
+404,Tennis Racket_404,Sports,Tennis Racket,Apple,761.25
+405,Cricket Bat_405,Sports,Cricket Bat,Adidas,15.2
+406,Laptop_406,Electronics,Laptop,Sony,223.5
+407,Jacket_407,Fashion,Jacket,Adidas,532.49
+408,Mobile_408,Electronics,Mobile,Apple,308.14
+409,Laptop_409,Electronics,Laptop,Nike,642.56
+410,Football_410,Sports,Football,Samsung,838.32
+411,Tennis Racket_411,Sports,Tennis Racket,Adidas,26.27
+412,Jacket_412,Fashion,Jacket,Apple,298.36
+413,Tablet_413,Electronics,Tablet,Sony,248.16
+414,Football_414,Sports,Football,Samsung,528.25
+415,Chair_415,Home,Chair,Adidas,548.64
+416,Mobile_416,Electronics,Mobile,Nike,53.1
+417,Cricket Bat_417,Sports,Cricket Bat,Sony,749.84
+418,Chair_418,Home,Chair,Sony,248.71
+419,Tablet_419,Electronics,Tablet,Sony,142.08
+420,Sofa_420,Home,Sofa,Sony,815.37
+421,Jacket_421,Fashion,Jacket,Nike,981.01
+422,Tennis Racket_422,Sports,Tennis Racket,Apple,813.38
+423,Tablet_423,Electronics,Tablet,Nike,46.61
+424,Shirt_424,Fashion,Shirt,Apple,886.93
+425,Table_425,Home,Table,Adidas,404.24
+426,Cricket Bat_426,Sports,Cricket Bat,Samsung,755.76
+427,Jeans_427,Fashion,Jeans,Sony,863.52
+428,Tablet_428,Electronics,Tablet,Sony,280.48
+429,Table_429,Home,Table,Nike,745.87
+430,Cricket Bat_430,Sports,Cricket Bat,Apple,501.24
+431,Cricket Bat_431,Sports,Cricket Bat,Adidas,274.05
+432,Tablet_432,Electronics,Tablet,Nike,88.14
+433,Jacket_433,Fashion,Jacket,Sony,328.0
+434,Mobile_434,Electronics,Mobile,Sony,313.43
+435,Football_435,Sports,Football,Nike,358.03
+436,Tablet_436,Electronics,Tablet,Sony,618.7
+437,Cricket Bat_437,Sports,Cricket Bat,Samsung,84.29
+438,Cricket Bat_438,Sports,Cricket Bat,Adidas,803.09
+439,Shirt_439,Fashion,Shirt,Apple,850.18
+440,Football_440,Sports,Football,Apple,76.56
+441,Table_441,Home,Table,Nike,949.97
+442,Tablet_442,Electronics,Tablet,Apple,682.27
+443,Table_443,Home,Table,Nike,765.45
+444,Jacket_444,Fashion,Jacket,Sony,404.05
+445,Chair_445,Home,Chair,Samsung,35.65
+446,Jeans_446,Fashion,Jeans,Adidas,393.12
+447,Mobile_447,Electronics,Mobile,Sony,707.0
+448,Jacket_448,Fashion,Jacket,Sony,697.04
+449,Football_449,Sports,Football,Samsung,144.37
+450,Mobile_450,Electronics,Mobile,Apple,899.69
+451,Football_451,Sports,Football,Sony,671.16
+452,Tablet_452,Electronics,Tablet,Adidas,297.46
+453,Chair_453,Home,Chair,Apple,795.76
+454,Shirt_454,Fashion,Shirt,Apple,794.15
+455,Jeans_455,Fashion,Jeans,Samsung,367.29
+456,Table_456,Home,Table,Adidas,138.47
+457,Laptop_457,Electronics,Laptop,Sony,404.18
+458,Tennis Racket_458,Sports,Tennis Racket,Nike,771.47
+459,Laptop_459,Electronics,Laptop,Sony,645.92
+460,Cricket Bat_460,Sports,Cricket Bat,Adidas,351.07
+461,Shirt_461,Fashion,Shirt,Nike,507.84
+462,Laptop_462,Electronics,Laptop,Adidas,161.49
+463,Shirt_463,Fashion,Shirt,Sony,935.39
+464,Jeans_464,Fashion,Jeans,Adidas,895.98
+465,Mobile_465,Electronics,Mobile,Apple,638.71
+466,Chair_466,Home,Chair,Sony,618.28
+467,Tablet_467,Electronics,Tablet,Apple,595.89
+468,Shirt_468,Fashion,Shirt,Adidas,723.43
+469,Sofa_469,Home,Sofa,Samsung,826.98
+470,Laptop_470,Electronics,Laptop,Samsung,949.06
+471,Sofa_471,Home,Sofa,Apple,769.29
+472,Tennis Racket_472,Sports,Tennis Racket,Samsung,503.06
+473,Sofa_473,Home,Sofa,Sony,488.12
+474,Cricket Bat_474,Sports,Cricket Bat,Nike,82.24
+475,Laptop_475,Electronics,Laptop,Nike,421.47
+476,Football_476,Sports,Football,Sony,610.59
+477,Sofa_477,Home,Sofa,Sony,736.86
+478,Table_478,Home,Table,Apple,763.06
+479,Mobile_479,Electronics,Mobile,Apple,471.81
+480,Table_480,Home,Table,Apple,149.47
+481,Mobile_481,Electronics,Mobile,Nike,865.52
+482,Football_482,Sports,Football,Apple,815.34
+483,Chair_483,Home,Chair,Apple,503.28
+484,Cricket Bat_484,Sports,Cricket Bat,Sony,502.4
+485,Mobile_485,Electronics,Mobile,Adidas,462.66
+486,Shirt_486,Fashion,Shirt,Adidas,359.37
+487,Mobile_487,Electronics,Mobile,Nike,601.54
+488,Cricket Bat_488,Sports,Cricket Bat,Adidas,18.1
+489,Mobile_489,Electronics,Mobile,Apple,883.63
+490,Table_490,Home,Table,Sony,54.79
+491,Tablet_491,Electronics,Tablet,Adidas,202.71
+492,Chair_492,Home,Chair,Nike,509.21
+493,Sofa_493,Home,Sofa,Adidas,127.62
+494,Mobile_494,Electronics,Mobile,Sony,796.95
+495,Sofa_495,Home,Sofa,Sony,757.42
+496,Jacket_496,Fashion,Jacket,Adidas,407.37
+497,Laptop_497,Electronics,Laptop,Samsung,145.67
+498,Table_498,Home,Table,Adidas,462.42
+499,Jeans_499,Fashion,Jeans,Adidas,325.34
+500,Tennis Racket_500,Sports,Tennis Racket,Sony,597.79
